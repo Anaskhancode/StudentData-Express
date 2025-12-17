@@ -1,0 +1,92 @@
+#student_heading{
+    text-align: center;
+    color: blue;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+#table_div{
+    margin-top: 50px;
+    border: 2px solid red;
+    padding: 20px;
+}
+
+#employee_heading{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom: 20px;
+}
+
+
+#table_body{
+    font-style: italic;
+}  
+
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse; 
+    text-align: center;
+    cursor: pointer;
+}
+.details{
+    max-width: 150px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+
+
+
+.details:hover{
+    background-color: lightgrey;
+    color: blue;
+    overflow: visible;
+    white-space: normal;
+    z-index: 1;
+
+}
+
+.bi-person-plus-fill{
+    /* background-color: black;
+    color: white;
+    border: 2px solid red; */
+    font-size: 40px;
+}
+
+.bi-database-check{
+    font-size: 40px;
+}
+
+.bi-person-dash{
+    font-size: 20px;
+    color: red;
+}
+
+/* ---------------------------------------- */
+
+
+#reg_heading{
+     text-align: center;
+    color: blue;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+#main{
+    border: 2px solid green;
+    padding: 20px;
+    margin-top: 50px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+#reg_body{
+    background-image: url('media/s3.jpg');
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#main_div{
+    margin-top: 50px;
+}

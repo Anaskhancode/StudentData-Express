@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Data Store</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body id="reg_body">
+    <div class="container-fluid">
+        <div class="row">
+        <div class="col-md-4"></div>
+            <div class="col-md-4" id="main">
+                <h1 class="text-center" id="reg_heading">Registeration Form</h1>
+                <form action="/regformsubmit" method="post">
+                        <label for="username" class="mt-4">Username</label>
+                        <input type="text" class="form-control mt-2" id="username" name="username" placeholder="Enter uniuq username" required>
+                        <label for="email">Email</label>
+                        <input type="email" class="form-control mt-2" id="email" name="email" placeholder="Enter valid Email" required>
+                        <label for="pass">Password</label>
+                        <input type="password" class="form-control mt-2" id="pass" name="pass" placeholder="Enter uniuq password" required>
+                        <button type="submit" class="form-control mt-4 btn btn-success">Register</button>
+                </form>
+                <a href="/Login"><button class="form-control mt-2 btn btn-primary">Login</button></a>
+            </div>   
+
+        </div>
+        <div class="col-md-4"></div>
+        </div>
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>

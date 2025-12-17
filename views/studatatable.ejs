@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data Table</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <div class="container-fluid" id="main_div">
+      <div class="row justify-content-md-center" >
+        <div class="col-md-1">
+           <a href="/stuform"><i class="bi bi-person-plus-fill"></i></i></a>
+           <p>Click to back to the entry page</p>
+        </div>
+        <div class="col-md-8" id="table_div">
+          <h1 class="text-center" id="student_heading">Students library Details Page</h1>
+          <table class="table  table-striped">
+            <thead>
+              <tr>
+                <th>#</th> 
+                <th>Student  Name</th>
+                <th>Student  Book Name</th>
+                <th>Student  Email</th>
+                <th>Book issue Date </th>
+                <th>Remove Student</th>
+                <th>Edit Student  Data</th>
+                <!-- <th>Add Books</th> -->
+              </tr>
+            </thead>
+            <tbody id="table_body">
+              <% records.map((item,index) => { %>
+                <tr>
+                <th class="details"><%= index + 1 %></th>
+                <td class="details"><%= item.stuName %></td>
+                <td class="details"><%= item.stuBook %></td>
+                <td class="details"><%= item.stuEmail %></td>
+                <td class="details"><%= item.stuDate %></td>
+                <td><a href="/delete/<%=item.id%>"><i class="bi bi-person-dash"></i></a></td>
+                <td><a href="/edit/<%=item.id%>"><i class="bi bi-pencil"></i></a></td>
+                <!-- <td><a href="/addbook/<%=item.id%>"><i class="bi bi-pencil"></i></a></td> -->
+                </tr>
+              <% }) %>
+            </tbody>
+          </table>
+        </div>
+        <div class="col-md-2">
+            <h5>Username: <b style="color: blue;"><%= username %></b></h5>
+           <a href="/Logout"><button class="form-control btn btn-danger" >LogOut</button></a>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <% if (showLoginAlert) { %>
+      <script>
+        alert("Successfully logged in By : <%= username%>");
+      </script>
+    <% } %>
+  </body>
+</html>
+ 
